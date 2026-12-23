@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文历史动画 · 鸸鹋战争风格"
+  short_description: "沿用《鸸鹋战争》的手绘喜剧风格，用新选题制作中文竖屏历史动画短片"
+  default_prompt: "用 $code-history-short-zh 为一个新的历史事件设计中文竖屏喜剧短片，先给出史实依据、开场画面和结尾反转。"
